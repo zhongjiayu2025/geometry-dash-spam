@@ -7,7 +7,7 @@ export type DemonEntry = {
 
 export const DEMON_SOURCE_URL = "https://pointercrate.com/demonlist/";
 export const DEMON_API_URL = "https://pointercrate.com/api/v2/demons/listed/?limit=50";
-export const DEMON_VERIFIED_AT = "2026-11-28";
+export const DEMON_VERIFIED_AT = "2026-11-30";
 
 export const DEMONS: DemonEntry[] = [
   { rank: 1, level: "GRIEF", publisher: "icedcave", difficulty: "Extreme Demon" },
@@ -26,12 +26,12 @@ export const DEMONS: DemonEntry[] = [
   { rank: 14, level: "The Bloop", publisher: "[TARIQ] murkkat", difficulty: "Extreme Demon" },
   { rank: 15, level: "Every End", publisher: "MindCap", difficulty: "Extreme Demon" },
   { rank: 16, level: "Ashley Wave Trials", publisher: "oddmod", difficulty: "Extreme Demon" },
-  { rank: 17, level: "Silent clubstep", publisher: "TheRealSailent", difficulty: "Extreme Demon" },
-  { rank: 18, level: "Ultra Paracosm", publisher: "declanlc", difficulty: "Extreme Demon" },
-  { rank: 19, level: "Penumbral", publisher: "cherryteam", difficulty: "Extreme Demon" },
-  { rank: 20, level: "andromeda", publisher: "Insxne97", difficulty: "Extreme Demon" },
-  { rank: 21, level: "KILLSTEALER", publisher: "rynoxious", difficulty: "Extreme Demon" },
-  { rank: 22, level: "Subsuming Vortex", publisher: "[TCD] Cursed", difficulty: "Extreme Demon" },
+  { rank: 17, level: "KILLSTEALER", publisher: "rynoxious", difficulty: "Extreme Demon" },
+  { rank: 18, level: "Subsuming Vortex", publisher: "[TCD] Cursed", difficulty: "Extreme Demon" },
+  { rank: 19, level: "Silent clubstep", publisher: "TheRealSailent", difficulty: "Extreme Demon" },
+  { rank: 20, level: "Penumbral", publisher: "cherryteam", difficulty: "Extreme Demon" },
+  { rank: 21, level: "Ultra Paracosm", publisher: "declanlc", difficulty: "Extreme Demon" },
+  { rank: 22, level: "andromeda", publisher: "Insxne97", difficulty: "Extreme Demon" },
   { rank: 23, level: "Anathema", publisher: "nikroplays", difficulty: "Extreme Demon" },
   { rank: 24, level: "Defeated Circles", publisher: "GXQ", difficulty: "Extreme Demon" },
   { rank: 25, level: "Avernus", publisher: "PockeWindfish", difficulty: "Extreme Demon" },
