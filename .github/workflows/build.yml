@@ -137,7 +137,8 @@ jobs:
               raise SystemExit(f"unexpected sitemap root: {root.tag}")
           if len(urls) < 20:
               raise SystemExit(f"too few sitemap URLs: {len(urls)}")
-          bad = [url for url in urls if not url.startswith("https://geometrydashspam.cc")]
+          from urllib.parse import urlsplit
+          bad = [url for url in urls if urlsplit(url).scheme != "https" or urlsplit(url).netloc != "geometrydashspam.cc"]
           if bad:
               raise SystemExit(f"non-canonical sitemap URLs: {bad[:5]}")
           print(f"sitemap.xml parsed successfully with {len(urls)} URLs")
@@ -189,6 +190,37 @@ jobs:
               rm -f "$output"
             done
           done
+
+      - name: Verify AI search crawler-like access
+        if: ${{ !cancelled() }}
+        shell: bash
+        run: |
+          set -uo pipefail
+          # A spoofed user agent is not a verified bot. This is an edge smoke test only.
+          failed=0
+          for agent in "OAI-SearchBot" "PerplexityBot" "bingbot"; do
+            for route in "/" "/geometry-dash-wave" "/cps-test" "/robots.txt" "/sitemap.xml" "/llms.txt"; do
+              body="$(mktemp)"
+              status="$(curl -sS --connect-timeout 10 --max-time 20 -A "$agent" -o "$body" -w '%{http_code}' "https://geometrydashspam.cc$route")" || status="network-error"
+              if [[ "$status" != "200" ]] || grep -Eiq '<title>Just a moment|<title>Attention Required|cf-chl-challenge' "$body"; then
+                echo "::warning::AI crawler-like smoke test: $agent $route HTTP $status or challenge; inspect verified crawler access at the CDN"
+                failed=1
+              else
+                case "$route" in
+                  /robots.txt) grep -Fqi 'Sitemap: https://geometrydashspam.cc/sitemap.xml' "$body" || failed=1 ;;
+                  /sitemap.xml) grep -Fq 'http://www.sitemaps.org/schemas/sitemap/0.9' "$body" || failed=1 ;;
+                  /llms.txt) grep -Fq '# Geometry Dash Spam' "$body" || failed=1 ;;
+                  *) grep -Eiq '<h1[ >]' "$body" || failed=1 ;;
+                esac
+                echo "AI crawler-like smoke test: $agent $route HTTP $status"
+              fi
+              rm -f "$body"
+            done
+          done
+          if [[ "$failed" != "0" ]]; then
+            echo "::warning::One or more AI crawler-like probes failed. Check Cloudflare Security Events and verified crawler access; do not whitelist spoofed user agents."
+          fi
+          echo "AI crawler-like probe completed; this does not certify real crawler indexing."
 
       - name: Verify production AdSense ownership files
         shell: bash

@@ -86,3 +86,13 @@ Private analytics and Search Console metrics should stay out of this public repo
 
 - `SEO-GEO-PROJECT-BRIEF.md` records this site's approved intent ownership, indexation policy, source registry, entity map, schema plan and crawler policy.
 - `SEO-GEO-RELEASE-EVIDENCE.md` records deterministic release checks and production verification without publishing private Search Console numbers.
+
+## December 2026 crawler and answer-engine checks
+
+- Keep the wildcard allow policy for public pages; the edge must not inadvertently challenge verified search crawlers.
+- Check the actual production robots.txt (including any CDN-managed rules), sitemap.xml, homepage and representative tools with ordinary and search-crawler-like user agents. User-agent emulation is only a smoke test and cannot establish verified crawler access.
+- Diagnose HTTP 403/429 and CDN challenge responses in Cloudflare Security Events. Do not bypass the WAF merely by matching an unverified user-agent string. Use verified-bot classifications and official crawler IP documentation where appropriate.
+- Search discovery and training permissions are separate. Keep existing training policy unchanged unless the owner requests a change.
+- Review Google Search Console generative AI eligibility settings where available, and use URL Inspection for actual indexability. Google documentation: https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+- OpenAI publisher documentation: https://help.openai.com/en/articles/12627856-publishers-and-developers-faq
+- Use real, reproducible tool examples rather than invented player statistics; the Wave Rhythm Lab examples are calculated from its own model, not official game physics.

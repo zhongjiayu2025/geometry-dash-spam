@@ -114,6 +114,22 @@ export default function GeometryDashWavePage() {
       </section>
 
       <WaveRhythmLab />
+      <section aria-labelledby="wave-rhythm-example" className="mx-auto mb-7 max-w-5xl rounded-xl border border-white/10 bg-slate-900/30 p-5">
+        <h2 id="wave-rhythm-example" className="mb-3 text-xl font-bold text-white">Why the same CPS can produce different wave paths</h2>
+        <p className="text-sm leading-7 text-slate-300">In the Wave Rhythm Lab, each press-and-release cycle takes the hold time plus the release time. Press frequency equals 1,000 divided by the cycle length in milliseconds. These three example settings all produce 5 CPS, but their vertical paths differ in the site's simplified movement model.</p>
+        <div className="mt-4 overflow-x-auto">
+          <table className="w-full text-left text-sm text-slate-300">
+            <caption className="sr-only">Modeled wave rhythm comparison at 5 CPS</caption>
+            <thead className="text-white"><tr><th scope="col" className="p-2">Hold / release</th><th scope="col" className="p-2">Hold share</th><th scope="col" className="p-2">Net direction</th></tr></thead>
+            <tbody className="divide-y divide-white/10">
+              <tr><td className="p-2">100 / 100 ms</td><td className="p-2">50%</td><td className="p-2">Balanced</td></tr>
+              <tr><td className="p-2">150 / 50 ms</td><td className="p-2">75%</td><td className="p-2">Upward</td></tr>
+              <tr><td className="p-2">50 / 150 ms</td><td className="p-2">25%</td><td className="p-2">Downward</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-3 text-sm leading-7 text-slate-400">Try the three presets in the lab, then repeat a live run with one difficulty and input device. These are calculated examples, not measured player performance or official Geometry Dash physics. Obstacles and frame timing can affect a live run.</p>
+      </section>
       <noscript><p className="mx-auto mb-4 max-w-5xl rounded-lg border border-amber-500/30 bg-amber-950/20 p-4 text-sm text-amber-100">
         Enable JavaScript to change hold and release timing or play the trainer. The practice explanation remains readable without it.
       </p></noscript>

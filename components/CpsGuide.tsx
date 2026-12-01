@@ -52,6 +52,13 @@ export default function CpsGuide() {
             </tbody>
           </table>
         </div>
+        <h3 className="mb-2 mt-6 text-lg font-bold text-white">Worked example: burst speed versus sustained speed</h3>
+        <p className="text-sm leading-7 text-slate-300">
+          Suppose a 5-second trial registers 50 clicks (10 CPS), while a separate 30-second trial registers 240 clicks (8 CPS).
+          The longer trial averages 2 fewer clicks per second, or 20% below the short-trial pace. This is a hypothetical comparison,
+          not a player benchmark. Keep the input method and device the same and repeat both durations before drawing conclusions.
+          A lower sustained rate alone does not establish a hardware fault or predict wave survival.
+        </p>
         <h3 className="mb-2 mt-6 text-lg font-bold text-white">Try the same test three times</h3>
         <p className="text-sm leading-7 text-slate-300">
           Pick 10 seconds, use the same mouse or key, and complete three trials. Compare typical speed, timing regularity
