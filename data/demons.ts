@@ -7,7 +7,7 @@ export type DemonEntry = {
 
 export const DEMON_SOURCE_URL = "https://pointercrate.com/demonlist/";
 export const DEMON_API_URL = "https://pointercrate.com/api/v2/demons/listed/?limit=50";
-export const DEMON_VERIFIED_AT = "2026-11-30";
+export const DEMON_VERIFIED_AT = "2026-12-03";
 
 export const DEMONS: DemonEntry[] = [
   { rank: 1, level: "GRIEF", publisher: "icedcave", difficulty: "Extreme Demon" },
@@ -53,9 +53,9 @@ export const DEMONS: DemonEntry[] = [
   { rank: 41, level: "KOCMOC", publisher: "cherryteam", difficulty: "Extreme Demon" },
   { rank: 42, level: "BEING HOME", publisher: "[FC] Turtl123", difficulty: "Extreme Demon" },
   { rank: 43, level: "Deimos", publisher: "ItsHybrid", difficulty: "Extreme Demon" },
-  { rank: 44, level: "CHIL", publisher: "McCoco", difficulty: "Extreme Demon" },
-  { rank: 45, level: "zorin", publisher: "태리", difficulty: "Extreme Demon" },
-  { rank: 46, level: "Prismline", publisher: "ItsHarryy", difficulty: "Extreme Demon" },
+  { rank: 44, level: "zorin", publisher: "태리", difficulty: "Extreme Demon" },
+  { rank: 45, level: "Prismline", publisher: "ItsHarryy", difficulty: "Extreme Demon" },
+  { rank: 46, level: "CHIL", publisher: "McCoco", difficulty: "Extreme Demon" },
   { rank: 47, level: "Sakupen Circles", publisher: "[TCD] Diamond", difficulty: "Extreme Demon" },
   { rank: 48, level: "The Salt Factory", publisher: "[UFA] Nickname09", difficulty: "Extreme Demon" },
   { rank: 49, level: "Master of Puppets", publisher: "TheZinkYT", difficulty: "Extreme Demon" },
