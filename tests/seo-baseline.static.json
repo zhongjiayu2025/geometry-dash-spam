@@ -1,0 +1,968 @@
+{
+  "kind": "seo-static",
+  "base_url": "https://geometrydashspam.cc",
+  "route_layout": "flat-html",
+  "pages_scanned": 60,
+  "summary": {
+    "error": 0,
+    "warning": 31,
+    "info": 14
+  },
+  "scope": "Reviewed core-field projection of actual Next static export audit; 46 sitemap pages, 12 intentional noindex routes and two error templates; no live HTTP or indexing claim. Title, description, H1 text and schema fingerprint omitted.",
+  "provenance": {
+    "source_run": 49098886842,
+    "artifact_id": 16669991037,
+    "entry": "seo-static.json",
+    "source_sha256": "f68badac7e6035b3ec5c4f3115498113c1b3d10587a868a9bfb34c1c0cc74e50",
+    "workflow_checkout_commit": "c6b4bc234094a75642e67ea500c296e9295aee94",
+    "shared_audit_blob": "df1b9ca189e7c0e6e94a0c0c7336e5dfb5629e7d"
+  },
+  "pages": [
+    {
+      "route": "/404.html",
+      "canonical": [],
+      "robots_meta": [
+        "noindex",
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 63,
+      "h1_count": 0,
+      "hreflang": []
+    },
+    {
+      "route": "/_not-found.html",
+      "canonical": [],
+      "robots_meta": [
+        "noindex",
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 63,
+      "h1_count": 0,
+      "hreflang": []
+    },
+    {
+      "route": "/about",
+      "canonical": [
+        "https://geometrydashspam.cc/about"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 2,
+      "sitemap_listed": true,
+      "in_site_links": 63,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/aim-trainer",
+      "canonical": [
+        "https://geometrydashspam.cc/aim-trainer"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 68,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/blog/30-day-spam-challenge",
+      "canonical": [
+        "https://geometrydashspam.cc/blog/30-day-spam-challenge"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 69,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/blog/best-mouse-for-spam-geometry-dash",
+      "canonical": [
+        "https://geometrydashspam.cc/blog/best-mouse-for-spam-geometry-dash"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 71,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/blog/common-spam-mistakes",
+      "canonical": [
+        "https://geometrydashspam.cc/blog/common-spam-mistakes"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 72,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/blog/evaluate-geometry-dash-spam-advice",
+      "canonical": [
+        "https://geometrydashspam.cc/blog/evaluate-geometry-dash-spam-advice"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 74,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/blog/how-to-improve-cps-geometry-dash",
+      "canonical": [
+        "https://geometrydashspam.cc/blog/how-to-improve-cps-geometry-dash"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 81,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/blog/mobile-vs-pc-spam",
+      "canonical": [
+        "https://geometrydashspam.cc/blog/mobile-vs-pc-spam"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 74,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/blog/notable-wave-spam-levels",
+      "canonical": [
+        "https://geometrydashspam.cc/blog/notable-wave-spam-levels"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 69,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/blog/science-of-clicking",
+      "canonical": [
+        "https://geometrydashspam.cc/blog/science-of-clicking"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 71,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/blog/top-spam-levels-2026",
+      "canonical": [
+        "https://geometrydashspam.cc/blog/top-spam-levels-2026"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 90,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/blog/wave-vs-ufo-spam",
+      "canonical": [
+        "https://geometrydashspam.cc/blog/wave-vs-ufo-spam"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 71,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/blog/what-is-spam-geometry-dash-guide",
+      "canonical": [
+        "https://geometrydashspam.cc/blog/what-is-spam-geometry-dash-guide"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 82,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/blog",
+      "canonical": [
+        "https://geometrydashspam.cc/blog"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 77,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/bpm-tapper",
+      "canonical": [
+        "https://geometrydashspam.cc/bpm-tapper"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 65,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/butterfly-click",
+      "canonical": [
+        "https://geometrydashspam.cc/butterfly-click"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 68,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/chimp-test",
+      "canonical": [
+        "https://geometrydashspam.cc/chimp-test"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 65,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/contact",
+      "canonical": [
+        "https://geometrydashspam.cc/contact"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 2,
+      "sitemap_listed": true,
+      "in_site_links": 62,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/cps-test",
+      "canonical": [
+        "https://geometrydashspam.cc/cps-test"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 5,
+      "sitemap_listed": true,
+      "in_site_links": 75,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/dashboard",
+      "canonical": [
+        "https://geometrydashspam.cc/dashboard"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 65,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/dashmetry",
+      "canonical": [
+        "https://geometrydashspam.cc/dashmetry"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 67,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/demon-list/spam-demons",
+      "canonical": [
+        "https://geometrydashspam.cc/demon-list/spam-demons"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 71,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/demon-list/wave-demons",
+      "canonical": [
+        "https://geometrydashspam.cc/demon-list/wave-demons"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 73,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/demon-list",
+      "canonical": [
+        "https://geometrydashspam.cc/demon-list"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 70,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/double-click",
+      "canonical": [
+        "https://geometrydashspam.cc/double-click"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": false,
+      "in_site_links": 69,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/drag-click",
+      "canonical": [
+        "https://geometrydashspam.cc/drag-click"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 70,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/easiest-demons",
+      "canonical": [
+        "https://geometrydashspam.cc/easiest-demons"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 66,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/geometry-dash-breeze",
+      "canonical": [
+        "https://geometrydashspam.cc/geometry-dash-breeze"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 67,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/geometry-dash-clicker",
+      "canonical": [
+        "https://geometrydashspam.cc/geometry-dash-clicker"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 65,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/geometry-dash-codes",
+      "canonical": [
+        "https://geometrydashspam.cc/geometry-dash-codes"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 70,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/geometry-dash-difficulty-faces",
+      "canonical": [
+        "https://geometrydashspam.cc/geometry-dash-difficulty-faces"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 65,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/geometry-dash-stuttering-high-end-pc",
+      "canonical": [
+        "https://geometrydashspam.cc/geometry-dash-stuttering-high-end-pc"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 66,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/geometry-dash-vault-of-secrets-codes",
+      "canonical": [
+        "https://geometrydashspam.cc/geometry-dash-vault-of-secrets-codes"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 67,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/geometry-dash-wave",
+      "canonical": [
+        "https://geometrydashspam.cc/geometry-dash-wave"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 5,
+      "sitemap_listed": true,
+      "in_site_links": 80,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/hardest-level",
+      "canonical": [
+        "https://geometrydashspam.cc/hardest-level"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 67,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/how-to-get-diamonds-geometry-dash",
+      "canonical": [
+        "https://geometrydashspam.cc/how-to-get-diamonds-geometry-dash"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 66,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/how-to-get-gold-keys-geometry-dash",
+      "canonical": [
+        "https://geometrydashspam.cc/how-to-get-gold-keys-geometry-dash"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 67,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/",
+      "canonical": [
+        "https://geometrydashspam.cc"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 5,
+      "sitemap_listed": true,
+      "in_site_links": 95,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/jitter-click",
+      "canonical": [
+        "https://geometrydashspam.cc/jitter-click"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 67,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/key-rollover",
+      "canonical": [
+        "https://geometrydashspam.cc/key-rollover"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 69,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/keyboard-ghosting",
+      "canonical": [
+        "https://geometrydashspam.cc/keyboard-ghosting"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 70,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/keyboard-latency",
+      "canonical": [
+        "https://geometrydashspam.cc/keyboard-latency"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 69,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/leaderboard",
+      "canonical": [
+        "https://geometrydashspam.cc/leaderboard"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 64,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/mouse-acceleration",
+      "canonical": [
+        "https://geometrydashspam.cc/mouse-acceleration"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 65,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/polling-rate",
+      "canonical": [
+        "https://geometrydashspam.cc/polling-rate"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 3,
+      "sitemap_listed": true,
+      "in_site_links": 69,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/privacy",
+      "canonical": [
+        "https://geometrydashspam.cc/privacy"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 62,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/reaction-test",
+      "canonical": [
+        "https://geometrydashspam.cc/reaction-test"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 68,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/refresh-rate",
+      "canonical": [
+        "https://geometrydashspam.cc/refresh-rate"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 65,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/right-click",
+      "canonical": [
+        "https://geometrydashspam.cc/right-click"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 70,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/scroll-test",
+      "canonical": [
+        "https://geometrydashspam.cc/scroll-test"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 65,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/sitemap",
+      "canonical": [
+        "https://geometrydashspam.cc/sitemap"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 106,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/sound-reaction",
+      "canonical": [
+        "https://geometrydashspam.cc/sound-reaction"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 65,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/spacebar-counter",
+      "canonical": [
+        "https://geometrydashspam.cc/spacebar-counter"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 70,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/spam-challenge-list",
+      "canonical": [
+        "https://geometrydashspam.cc/spam-challenge-list"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 4,
+      "sitemap_listed": true,
+      "in_site_links": 73,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/system-info",
+      "canonical": [
+        "https://geometrydashspam.cc/system-info"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 65,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/terms",
+      "canonical": [
+        "https://geometrydashspam.cc/terms"
+      ],
+      "robots_meta": [
+        "index, follow",
+        "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": true,
+      "in_site_links": 62,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/typing-test",
+      "canonical": [
+        "https://geometrydashspam.cc/typing-test"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 65,
+      "h1_count": 1,
+      "hreflang": []
+    },
+    {
+      "route": "/visual-memory",
+      "canonical": [
+        "https://geometrydashspam.cc/visual-memory"
+      ],
+      "robots_meta": [
+        "noindex, follow"
+      ],
+      "html_lang": "en",
+      "schema_count": 1,
+      "sitemap_listed": false,
+      "in_site_links": 65,
+      "h1_count": 1,
+      "hreflang": []
+    }
+  ]
+}
