@@ -43,6 +43,25 @@ jobs:
       - name: Verify data and exported site
         run: npm run verify
 
+      - name: Shared static SEO evidence (advisory)
+        continue-on-error: true
+        run: |
+          python3 tools/seo_audit.py --site-dir out --base-url https://geometrydashspam.cc --output qa-seo/seo-static.json --fail-on never
+          if [ -f tests/seo-baseline.static.json ]; then
+            python3 tools/seo_drift.py --baseline tests/seo-baseline.static.json --current qa-seo/seo-static.json --output qa-seo/seo-drift.json || echo '::warning::SEO drift comparison unavailable'
+          else
+            echo 'SEO drift NOT_RUN: no reviewed baseline'
+          fi
+      - name: Retain shared static evidence
+        if: always()
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: geometry-static-seo-evidence
+          path: qa-seo/
+          retention-days: 7
+          if-no-files-found: warn
+
   verify-production:
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: build
