@@ -7,7 +7,7 @@ export type DemonEntry = {
 
 export const DEMON_SOURCE_URL = "https://pointercrate.com/demonlist/";
 export const DEMON_API_URL = "https://pointercrate.com/api/v2/demons/listed/?limit=50";
-export const DEMON_VERIFIED_AT = "2026-12-10";
+export const DEMON_VERIFIED_AT = "2026-12-17";
 
 export const DEMONS: DemonEntry[] = [
   { rank: 1, level: "GRIEF", publisher: "icedcave", difficulty: "Extreme Demon" },
@@ -21,8 +21,8 @@ export const DEMONS: DemonEntry[] = [
   { rank: 9, level: "ORBIT", publisher: "MindCap", difficulty: "Extreme Demon" },
   { rank: 10, level: "Antarctic Lights", publisher: "declanlc", difficulty: "Extreme Demon" },
   { rank: 11, level: "Nullscapes", publisher: "Kiba", difficulty: "Extreme Demon" },
-  { rank: 12, level: "Quanteuse processing", publisher: "Renn241", difficulty: "Extreme Demon" },
-  { rank: 13, level: "BOOBAWAMBA", publisher: "Akunakunn", difficulty: "Extreme Demon" },
+  { rank: 12, level: "BOOBAWAMBA", publisher: "Akunakunn", difficulty: "Extreme Demon" },
+  { rank: 13, level: "Quanteuse processing", publisher: "Renn241", difficulty: "Extreme Demon" },
   { rank: 14, level: "The Bloop", publisher: "[TARIQ] murkkat", difficulty: "Extreme Demon" },
   { rank: 15, level: "Every End", publisher: "MindCap", difficulty: "Extreme Demon" },
   { rank: 16, level: "Ashley Wave Trials", publisher: "oddmod", difficulty: "Extreme Demon" },
