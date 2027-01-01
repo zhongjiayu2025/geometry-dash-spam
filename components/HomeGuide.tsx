@@ -189,7 +189,7 @@ export default function HomeGuide() {
         </p>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           <Link href="/blog/top-spam-levels-2026" className="rounded-xl border border-fuchsia-500/20 bg-fuchsia-950/10 p-4 hover:border-fuchsia-400/40">
-            <h3 className="font-bold text-white mb-1">Top Spam Levels & Demon Guide 2026</h3>
+            <h3 className="font-bold text-white mb-1">Top Spam Levels & Demon Guide</h3>
             <p className="text-xs leading-5 text-slate-500">A source-led guide separating spam challenges, spam-heavy Demons and wave references.</p>
           </Link>
           <Link href="/spam-challenge-list" className="rounded-xl border border-fuchsia-500/20 bg-fuchsia-950/10 p-4 hover:border-fuchsia-400/40">

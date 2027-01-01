@@ -235,11 +235,11 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "11",
     slug: "top-spam-levels-2026",
-    title: "Top Geometry Dash Spam Levels & Demon Guide 2026",
+    title: "Top Geometry Dash Spam Levels & Demon Guide",
     excerpt:
-      "Looking for the hardest Geometry Dash spam levels? Use this source-led 2026 guide to separate Spam Challenge List rankings, spam-heavy Demons and wave practice references.",
+      "Looking for the hardest Geometry Dash spam levels? Use this guide to separate Spam Challenge List rankings, spam-heavy Demons and wave practice references.",
     date: "January 10, 2026",
-    updated: "October 17, 2026",
+    updated: "January 1, 2027",
     readTime: "4 min read",
     coverImage: "/blog-covers/top-spam-levels-2026.svg",
     tags: ["Levels", "Spam", "Demon List"],
@@ -285,6 +285,12 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 id="rankings" className="text-3xl font-display font-bold text-white mt-12 mb-6 scroll-mt-24">
           Where to find current spam rankings
         </h2>
+        <p className="mb-5 text-slate-300">
+          Comparing two records? Match the level ID and creator first. Then check the list name,
+          the date of the placement and the run linked by the list. A video titled “#1” can
+          describe the day it was uploaded. For a current position, use the list entry below
+          and note when you checked it.
+        </p>
         <div className="grid gap-4 md:grid-cols-2 my-6">
           <div className="rounded-xl border border-fuchsia-500/20 bg-fuchsia-950/10 p-5">
             <h3 className="mb-2 text-lg font-bold text-white">Spam Challenge List</h3>
